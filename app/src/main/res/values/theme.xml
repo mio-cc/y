@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">译幕</string>
+    <string name="service_label">译幕 · 屏幕翻译</string>
+    <string name="service_description">开始翻译后读取当前应用的可见文字及位置，并在原位置显示译文。Android 14 以上可在设备上识别窗口图像。选用大模型时会把待译文字和命中的术语发给你配置的服务。可在浮窗暂停或停止。</string>
+    <color name="ink">#302C28</color>
+    <color name="paper">#F7F5F1</color>
+    <style name="BaseTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">@color/paper</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/paper</item>
+        <item name="android:colorAccent">#85664F</item>
+        <item name="android:colorPrimary">@color/ink</item>
+        <item name="android:colorPrimaryDark">@color/ink</item>
+        <item name="android:colorControlActivated">#85664F</item>
+        <item name="android:colorError">#8B5246</item>
+        <item name="android:textColorHighlight">#52AF9075</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="AppTheme" parent="BaseTheme" />
+</resources>
